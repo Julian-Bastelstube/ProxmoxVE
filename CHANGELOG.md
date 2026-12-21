@@ -606,6 +606,22 @@ Exercise vigilance regarding copycat or coat-tailing sites that seek to exploit 
 
 </details>
 
+## 2026-12-21
+
+### 🚀 Updated Scripts
+
+  - #### 🐞 Bug Fixes
+
+    - endurain: bump Python from 3.13 to 3.15 [@github-actions](https://github.com/apps/github-actions) ([#19531](https://github.com/community-scripts/ProxmoxVE/pull/19531))
+    - Shoko: install ASP.NET Core 10 for Shoko 6 and repair existing installs [@karl-oscar233](https://github.com/karl-oscar233) ([#19524](https://github.com/community-scripts/ProxmoxVE/pull/19524))
+    - frigate: bump Node.js from 20 to 22 [@github-actions](https://github.com/apps/github-actions) ([#19528](https://github.com/community-scripts/ProxmoxVE/pull/19528))
+    - endurain: bump Node.js from 24 to 26 [@github-actions](https://github.com/apps/github-actions) ([#19527](https://github.com/community-scripts/ProxmoxVE/pull/19527))
+    - transmute: bump Node.js from 25 to 26 [@github-actions](https://github.com/apps/github-actions) ([#19529](https://github.com/community-scripts/ProxmoxVE/pull/19529))
+
+### 💾 Core
+
+  - update: find scripts that moved from DevScripts [@MickLesk](https://github.com/MickLesk) ([core#359](https://github.com/community-scripts/core/pull/359))
+
 ## 2026-12-20
 
 ### 🆕 New Scripts
